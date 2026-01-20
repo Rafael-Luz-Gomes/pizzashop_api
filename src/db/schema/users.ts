@@ -3,7 +3,7 @@ import { createId } from '@paralleldrive/cuid2'
 
 export const userRoleEnum = pgEnum('user_role', ['manager', 'customer'])
 
-export const usersTable = pgTable("users", {
+export const users = pgTable("users", {
   id: text().$defaultFn(() => createId()).primaryKey(),
   name: text().notNull(),
   email: text().notNull().unique(),
