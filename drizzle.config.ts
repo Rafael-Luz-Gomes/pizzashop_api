@@ -6,4 +6,7 @@ export default {
   dialect: "postgresql",
   strict: true, 
   verbose: true,
+  dbCredentials: {
+    url: 'postgresql://docker:docker@localhost:5432/pizzashop',
+  }
 } satisfies Config;
